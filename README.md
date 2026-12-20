@@ -1,5 +1,3 @@
-# AnalysisOfAlgorithmsHomework1
-
 # sorting algorithms project
 
 this project implements merge sort and quick sort. it uses both python and java. the code covers arrays and linked lists.
